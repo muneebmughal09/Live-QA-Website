@@ -128,13 +128,14 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-s
 <p class="lead">Testwright designs, develops and improves websites, mobile apps and custom software. We combine strong engineering, dependable QA automation and search-led optimization to deliver complete digital solutions.</p>
 <div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost" href="#services">Explore services</a></div>
 </div>
-<div class="run" aria-label="Example project delivery status">
-<div class="run-h"><span>project-launch.dashboard</span><span id="sum">preparing…</span></div>
-<div class="row" data-r="pass"><span class="st">·</span><span class="t">Website experience</span><span class="ms">ready</span></div>
-<div class="row" data-r="pass"><span class="st">·</span><span class="t">Mobile application</span><span class="ms">ready</span></div>
-<div class="row" data-r="fail"><span class="st">·</span><span class="t">Search optimization</span><span class="ms">review</span></div>
-<div class="row" data-r="pass"><span class="st">·</span><span class="t">Automated quality checks</span><span class="ms">passed</span></div>
-<div class="run-f" id="note">Preparing project status…</div>
+<div class="run" aria-label="Overview of Testwright's digital services">
+<div class="run-h"><span>service-portfolio.overview</span><span id="sum">our services</span></div>
+<div class="row" data-r="pass"><span class="st">·</span><span class="t">Web development</span><span class="ms">available</span></div>
+<div class="row" data-r="pass"><span class="st">·</span><span class="t">Mobile app development</span><span class="ms">available</span></div>
+<div class="row" data-r="pass"><span class="st">·</span><span class="t">Custom applications</span><span class="ms">available</span></div>
+<div class="row" data-r="pass"><span class="st">·</span><span class="t">QA automation</span><span class="ms">available</span></div>
+<div class="row" data-r="pass"><span class="st">·</span><span class="t">SEO &amp; growth</span><span class="ms">available</span></div>
+<div class="run-f" id="note">From first idea through launch and ongoing growth.</div>
 </div>
 </div></section>
 
@@ -238,8 +239,8 @@ button.setAttribute('aria-expanded',itemOpen?'true':'false');
 var rows=[].slice.call(document.querySelectorAll('.row')),note=document.getElementById('note'),sum=document.getElementById('sum');
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function show(r){var res=r.dataset.r;r.classList.add(res);r.querySelector('.st').textContent=res==='pass'?'✓':'✕'}
-if(reduce){rows.forEach(show);sum.textContent='3 ready, 1 in review';note.textContent='Final SEO review remains before launch.'}
-else{var i=0;(function next(){if(i<rows.length){show(rows[i++]);setTimeout(next,650)}else{sum.textContent='3 ready, 1 in review';note.textContent='Final SEO review remains before launch.'}})()}
+if(reduce){rows.forEach(show)}
+else{var i=0;(function next(){if(i<rows.length){show(rows[i++]);setTimeout(next,450)}})()}
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(e.target);
 var body='Name: '+d.get('n')+'\nEmail: '+d.get('e')+'\nService: '+d.get('s')+'\n\n'+d.get('m');
 document.getElementById('fm').textContent='Opening your email app to send the request…';
