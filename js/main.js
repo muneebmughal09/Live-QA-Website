@@ -36,7 +36,7 @@
   function initializeServiceOverview() {
     var rows = document.querySelectorAll(".row");
     var shouldReduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     function showRow(row) {
@@ -83,8 +83,7 @@
       var subject = encodeURIComponent("Quote request: " + service);
       var body = encodeURIComponent(message);
 
-      formMessage.textContent =
-        "Opening your email app to send the request…";
+      formMessage.textContent = "Opening your email app to send the request…";
       window.location.href =
         "mailto:muneebmughal7234@gmail.com?subject=" +
         subject +
